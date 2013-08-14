@@ -8,6 +8,6 @@ To use UnLog in your project, you will need to include the following maven depen
 <dependency>
     <groupId>com.github.unlog</groupId>
     <artifactId>unlog</artifactId>
-    <version>0.6.0</version>
+    <version>0.6.1</version>
 </dependency>
 }}}
