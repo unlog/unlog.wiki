@@ -2,7 +2,7 @@ This is the UnLog logging framework.
 
 An [[introduction can be found here|Introduction to UnLog]].
 
-To use UnLog in your project, you will need to include the following maven dependency in your project:
+To use the latest release of UnLog in your project, simply include the following maven dependency in your pom:
 
 {{{
 <dependency>
