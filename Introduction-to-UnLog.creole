@@ -22,4 +22,6 @@ public interface MyLog {
 }
 }}}
 
-So, with UnLog, the actual log statement is a call to an interface defined by the client code and not a call to the log framework itself.  The actual text written to the log file is simply the method name, split into words according to camel case conventions.  Most IDE's these days support intentional programming and will generate new log methods for you, so there is very little typing to do to maintain the extra log interface.
+So, with UnLog, the actual log statement is a call to an interface defined by the client code and not a call to the log framework itself.  Most IDE's these days support intentional programming and will generate new log methods for you, so there is very little typing to do to maintain the extra log interface - and the interface is implemented by UnLog on the fly, (using a dynamic proxy,) so there is nothing further for the client developer to do there, either.
+
+The actual text written to the log file is simply the method name, split into words according to camel case conventions.
